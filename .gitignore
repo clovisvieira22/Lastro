@@ -1,0 +1,17 @@
+# Segredos — nunca commitar
+.env
+*.p8
+*.pem
+rsa_key.pub
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Ferramentas / IDE
+.qodo/
+.idea/
+.vscode/
